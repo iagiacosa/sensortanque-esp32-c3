@@ -1,7 +1,7 @@
 {
     "version":            "1.1",
     "project_name":       "pruebatanque",
-    "project_version":    "1",
+    "project_version":    "53a3478-dirty",
     "project_path":       "C:/Users/marti/pruebatanque",
     "idf_path":           "C:/Espressif/frameworks/esp-idf-v5.2.2",
     "build_dir":          "C:/Users/marti/pruebatanque/build",
@@ -805,7 +805,7 @@
             "managed_reqs": [],
             "managed_priv_reqs": [],
             "file": "C:/Users/marti/pruebatanque/build/esp-idf/main/libmain.a",
-            "sources": [ "C:/Users/marti/pruebatanque/main/main.c", "C:/Users/marti/pruebatanque/main/modulos/tanque_config.c" ],
+            "sources": [ "C:/Users/marti/pruebatanque/main/main.c", "C:/Users/marti/pruebatanque/main/modulos/tanque_config.c", "C:/Users/marti/pruebatanque/main/modulos/sensor_gpio.c", "C:/Users/marti/pruebatanque/main/modulos/medir_pulso.S", "C:/Users/marti/pruebatanque/main/modulos/calculo_nivel.c" ],
             "include_dirs": [ ".", "modulos" ]
         },
         "mbedtls": {

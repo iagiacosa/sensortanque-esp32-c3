@@ -5,6 +5,7 @@
 #include "tanque_config.h"  //traemos la declaracion de ingresar_altura_tanque_cm()
 #include "medir_pulso.h"  //traemos al declaracion de medir_pulso_ciclos()
 #include "calculo_nivel.h" 
+#include "reporte_uart.h"
 
 #define UMBRAL_TENDENCIA_PCT 2.0f
 
@@ -39,23 +40,17 @@ void app_main(void){
                 UMBRAL_TENDENCIA_PCT
             );
 
-            printf("Ciclos: %lu | Dist: %.1f cm | Agua: %.1f cm (%.1f%%) | Tendencia: %s\n",
-                   (unsigned long)ciclos,
-                   estado.distancia_cm,
-                   estado.altura_agua_cm,
-                   estado.porcentaje_llenado,
-                   tendencia_a_texto(estado.tendencia));
+            reportar_estado_uart(estado.porcentaje_llenado,estado.tendencia);
+
             porcentaje_anterior=estado.porcentaje_llenado;
             tiene_lectura_previa=true;
         }
-
-        // Deja respirar a FreeRTOS / IDLE para que no salte el watchdog
+        
         vTaskDelay(pdMS_TO_TICKS(1000));
     }
 }
 
     // Próximos pasos del flujo (los iremos agregando uno por uno):
-    // 3.2.4 Reportar por UART (C)
     // 3.2.5 Evaluar estado crítico (C)
     // 3.2.6 Configurar buzzer (Assembler)
     // 3.2.7 Gestionar demoras (C)

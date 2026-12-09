@@ -5,6 +5,7 @@ idf_component_register(
         "modulos/sensor_gpio.c"
         "modulos/medir_pulso.S"
         "modulos/calculo_nivel.c"
+        "modulos/reporte_uart.c"
     INCLUDE_DIRS
         "."
         "modulos"

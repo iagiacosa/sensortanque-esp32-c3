@@ -1,0 +1,667 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xd (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4038428e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x1738
+load:0x403cc710,len:0xaf0
+load:0x403ce710,len:0x2e3c
+entry 0x403cc71a
+[0;32mI (24) boot: ESP-IDF v5.2.2-dirty 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec  8 2026 17:52:02[0m
+[0;32mI (25) boot: chip revision: v0.4[0m
+[0;32mI (28) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (33) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (37) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (73) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (81) boot: End of partition table[0m
+[0;32mI (85) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=082f8h ( 33528) map[0m
+[0;32mI (99) esp_image: segment 1: paddr=00018320 vaddr=3fc8a800 size=011bch (  4540) load[0m
+[0;32mI (103) esp_image: segment 2: paddr=000194e4 vaddr=40380000 size=06b34h ( 27444) load[0m
+[0;32mI (115) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=1323ch ( 78396) map[0m
+[0;32mI (131) esp_image: segment 4: paddr=00033264 vaddr=40386b34 size=03bf0h ( 15344) load[0m
+[0;32mI (137) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (138) boot: Disabling RNG early entropy source...[0m
+[0;32mI (140) cpu_start: Unicore app[0m
+[0;32mI (152) cpu_start: Pro cpu start user code[0m
+[0;32mI (152) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (153) cpu_start: Application information:[0m
+[0;32mI (153) cpu_start: Project name:     pruebatanque[0m
+[0;32mI (153) cpu_start: App version:      1[0m
+[0;32mI (153) cpu_start: Compile time:     Dec  8 2026 17:52:49[0m
+[0;32mI (153) cpu_start: ELF file SHA256:  f2ede08bd...[0m
+[0;32mI (153) cpu_start: ESP-IDF:          v5.2.2-dirty[0m
+[0;32mI (153) cpu_start: Min chip rev:     v0.3[0m
+[0;32mI (154) cpu_start: Max chip rev:     v1.99 [0m
+[0;32mI (154) cpu_start: Chip rev:         v0.4[0m
+[0;32mI (154) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (154) heap_init: At 3FC8C850 len 000337B0 (205 KiB): RAM[0m
+[0;32mI (155) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (155) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (155) heap_init: At 50000010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (156) spi_flash: detected chip: generic[0m
+[0;32mI (156) spi_flash: flash io: dio[0m
+[0;33mW (156) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (157) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (157) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (158) main_task: Started on CPU0[0m
+[0;32mI (158) main_task: Calling app_main()[0m
+==Inicio del sistema de medicion de tanque ===
+[0;31mE (19278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (19278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (19278) task_wdt: Tasks currently running:[0m
+[0;31mE (19278) task_wdt: CPU 0: main[0m
+[0;31mE (19278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x42009376  RA      : 0x42009b8a  SP      : 0x3fc8f4d0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d048  S1      : 0x3fc8f668  A0      : 0x3fc8f668  A1      : 0x3fc8d048  
+A2      : 0x00000000  A3      : 0x00000001  A4      : 0x00000009  A5      : 0x3fc8d2a8  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x3fc8a9fc  
+S4      : 0x4200e8a4  S5      : 0x00000001  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000004  MTVEC   : 0x3fc8d11c  MCAUSE  : 0x3fc8f52c  MTVAL   : 0x3fc8d048  
+MHARTID : 0x00000000  
+[0;31mE (24278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (24278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (24278) task_wdt: Tasks currently running:[0m
+[0;31mE (24278) task_wdt: CPU 0: main[0m
+[0;31mE (24278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038429e  RA      : 0x40384304  SP      : 0x3fc8f420  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d174  S1      : 0x00000000  A0      : 0x00000001  A1      : 0xffffffff  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x600c2000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0xffffffff  
+S4      : 0x4200e8a4  S5      : 0x00000002  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc90038  MTVAL   : 0x40383e22  
+MHARTID : 0x00000000  
+[0;31mE (29278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (29278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (29278) task_wdt: Tasks currently running:[0m
+[0;31mE (29278) task_wdt: CPU 0: main[0m
+[0;31mE (29278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038558e  RA      : 0x403812dc  SP      : 0x3fc8f480  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8f4bc  S1      : 0x00000004  A0      : 0x3fc8f4bc  A1      : 0x00000004  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x00000001  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x3fc8a9fc  
+S4      : 0x4200e8a4  S5      : 0x00000001  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc8d11c  MTVAL   : 0x3fc8a9fc  
+MHARTID : 0x00000000  
+[0;31mE (34278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (34278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (34278) task_wdt: Tasks currently running:[0m
+[0;31mE (34278) task_wdt: CPU 0: main[0m
+[0;31mE (34278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4200937e  RA      : 0x42009b8a  SP      : 0x3fc8f4d0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8cfe0  S1      : 0x3fc8f668  A0      : 0x3fc8f668  A1      : 0x3fc8cfe0  
+A2      : 0x3fc8a9f0  A3      : 0x00000004  A4      : 0x00000009  A5      : 0x4200473a  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x3fc8a9fc  
+S4      : 0x4200e8a4  S5      : 0x00000002  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000004  MTVEC   : 0x3fc8d11c  MCAUSE  : 0x3fc8f52c  MTVAL   : 0x3fc8cfe0  
+MHARTID : 0x3fc87408  
+[0;31mE (39278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (39278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (39278) task_wdt: Tasks currently running:[0m
+[0;31mE (39278) task_wdt: CPU 0: main[0m
+[0;31mE (39278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038429e  RA      : 0x40384304  SP      : 0x3fc8f420  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d174  S1      : 0x00000000  A0      : 0x00000001  A1      : 0x00000000  
+A2      : 0x00000000  A3      : 0x00000001  A4      : 0x00000000  A5      : 0x600c2000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x4200e8a4  S5      : 0x00000002  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc8d174  MTVAL   : 0x40383a82  
+MHARTID : 0x00000000  
+[0;31mE (44278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (44278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (44278) task_wdt: Tasks currently running:[0m
+[0;31mE (44278) task_wdt: CPU 0: main[0m
+[0;31mE (44278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4200937e  RA      : 0x42009b8a  SP      : 0x3fc8f4d0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8cfe0  S1      : 0x3fc8f668  A0      : 0x3fc8f668  A1      : 0x3fc8cfe0  
+A2      : 0x3fc8a9f0  A3      : 0x00000004  A4      : 0x00000009  A5      : 0x4200473a  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x3fc8a9fc  
+S4      : 0x4200e8a4  S5      : 0x00000002  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000004  MTVEC   : 0x3fc8d11c  MCAUSE  : 0x3fc8f52c  MTVAL   : 0x3fc8cfe0  
+MHARTID : 0x3fc87408  
+[0;31mE (49278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (49278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (49278) task_wdt: Tasks currently running:[0m
+[0;31mE (49278) task_wdt: CPU 0: main[0m
+[0;31mE (49278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x403842a0  RA      : 0x40383e90  SP      : 0x3fc8f430  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d1cc  S1      : 0x00000000  A0      : 0x00000002  A1      : 0xffffffff  
+A2      : 0x00000004  A3      : 0x00000001  A4      : 0x00000001  A5      : 0x00000000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0xffffffff  
+S4      : 0x4200e8a4  S5      : 0x00000001  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc90038  MTVAL   : 0xffffffff  
+MHARTID : 0x00000000  
+[0;31mE (54278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (54278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (54278) task_wdt: Tasks currently running:[0m
+[0;31mE (54278) task_wdt: CPU 0: main[0m
+[0;31mE (54278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4200e8f2  RA      : 0x4200e9f6  SP      : 0x3fc8f520  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8cf78  S1      : 0x3fc8f668  A0      : 0x3fc8f668  A1      : 0x3fc8cf78  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x000008c5  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x3fc8f668  MCAUSE  : 0x3fc8cf78  MTVAL   : 0x4200e9f6  
+MHARTID : 0x00000000  
+[0;31mE (59278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (59278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (59278) task_wdt: Tasks currently running:[0m
+[0;31mE (59278) task_wdt: CPU 0: main[0m
+[0;31mE (59278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038429e  RA      : 0x40384304  SP      : 0x3fc8f430  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc90038  S1      : 0x00000000  A0      : 0x00000001  A1      : 0x00000000  
+A2      : 0x00000000  A3      : 0x00000001  A4      : 0x00000000  A5      : 0x600c2000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x3fc8ffb4  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc90038  MTVAL   : 0x40383a82  
+MHARTID : 0x00000000  
+[0;31mE (64278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (64278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (64278) task_wdt: Tasks currently running:[0m
+[0;31mE (64278) task_wdt: CPU 0: main[0m
+[0;31mE (64278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038558e  RA      : 0x40381218  SP      : 0x3fc8f4e0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8f52c  S1      : 0x3fc8d11c  A0      : 0x3fc8f52c  A1      : 0xffffffff  
+A2      : 0x00000004  A3      : 0x00000001  A4      : 0x00000000  A5      : 0x00000001  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000004  S3      : 0xffffffff  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000004  MCAUSE  : 0x3fc8f52c  MTVAL   : 0x40381350  
+MHARTID : 0x42005b78  
+[0;31mE (69278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (69278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (69278) task_wdt: Tasks currently running:[0m
+[0;31mE (69278) task_wdt: CPU 0: main[0m
+[0;31mE (69278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038429e  RA      : 0x40384304  SP      : 0x3fc8f430  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc90038  S1      : 0x00000000  A0      : 0x00000001  A1      : 0xffffffff  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x600c2000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0xffffffff  
+S4      : 0x3fc8ffb4  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc90038  MTVAL   : 0x40383e22  
+MHARTID : 0x403813f2  
+[0;31mE (74278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (74278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (74278) task_wdt: Tasks currently running:[0m
+[0;31mE (74278) task_wdt: CPU 0: main[0m
+[0;31mE (74278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x42009376  RA      : 0x42009b8a  SP      : 0x3fc8f4d0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d048  S1      : 0x3fc8f668  A0      : 0x3fc8f668  A1      : 0x3fc8d048  
+A2      : 0x00000000  A3      : 0x00000001  A4      : 0x00000009  A5      : 0x3fc8d2a8  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x3fc8a9fc  
+S4      : 0x4200e8a4  S5      : 0x00000001  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000004  MTVEC   : 0x3fc8d11c  MCAUSE  : 0x3fc8f52c  MTVAL   : 0x3fc8d048  
+MHARTID : 0x00000000  
+[0;31mE (79278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (79278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (79278) task_wdt: Tasks currently running:[0m
+[0;31mE (79278) task_wdt: CPU 0: main[0m
+[0;31mE (79278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038429e  RA      : 0x40384304  SP      : 0x3fc8f420  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d174  S1      : 0x00000000  A0      : 0x00000001  A1      : 0x00000000  
+A2      : 0x00000000  A3      : 0x00000001  A4      : 0x00000000  A5      : 0x600c2000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x4200e8a4  S5      : 0x00000002  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc8d174  MTVAL   : 0x40383a82  
+MHARTID : 0x00000000  
+[0;31mE (84278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (84278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (84278) task_wdt: Tasks currently running:[0m
+[0;31mE (84278) task_wdt: CPU 0: main[0m
+[0;31mE (84278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x403839aa  RA      : 0x40383c44  SP      : 0x3fc8f4a0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d11c  S1      : 0x3fc8f610  A0      : 0x3fc8d11c  A1      : 0x00000000  
+A2      : 0x00000000  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x00000000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0xffffffff  MTVAL   : 0x4200a304  
+MHARTID : 0x3fc87408  
+[0;31mE (89278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (89278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (89278) task_wdt: Tasks currently running:[0m
+[0;31mE (89278) task_wdt: CPU 0: main[0m
+[0;31mE (89278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038558e  RA      : 0x403812dc  SP      : 0x3fc8f480  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8f4bc  S1      : 0x00000004  A0      : 0x3fc8f4bc  A1      : 0x00000004  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x00000001  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x3fc8a9fc  
+S4      : 0x4200e8a4  S5      : 0x00000001  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc8d11c  MTVAL   : 0x3fc8a9fc  
+MHARTID : 0x00000000  
+[0;31mE (94278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (94278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (94278) task_wdt: Tasks currently running:[0m
+[0;31mE (94278) task_wdt: CPU 0: main[0m
+[0;31mE (94278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038558e  RA      : 0x403812dc  SP      : 0x3fc8f480  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8f4bc  S1      : 0x00000004  A0      : 0x3fc8f4bc  A1      : 0x00000004  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x00000001  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x3fc8a9fc  
+S4      : 0x4200e8a4  S5      : 0x00000001  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc8d11c  MTVAL   : 0x3fc8a9fc  
+MHARTID : 0x00000000  
+[0;31mE (99278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (99278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (99278) task_wdt: Tasks currently running:[0m
+[0;31mE (99278) task_wdt: CPU 0: main[0m
+[0;31mE (99278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038429e  RA      : 0x40384304  SP      : 0x3fc8f420  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d174  S1      : 0x00000000  A0      : 0x00000001  A1      : 0xffffffff  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x600c2000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0xffffffff  
+S4      : 0x4200e8a4  S5      : 0x00000002  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc90038  MTVAL   : 0x40383e22  
+MHARTID : 0x00000000  
+[0;31mE (104278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (104278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (104278) task_wdt: Tasks currently running:[0m
+[0;31mE (104278) task_wdt: CPU 0: main[0m
+[0;31mE (104278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x403839aa  RA      : 0x40383c44  SP      : 0x3fc8f4a0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d11c  S1      : 0x3fc8f610  A0      : 0x3fc8d11c  A1      : 0x00000000  
+A2      : 0x00000000  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x00000000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0xffffffff  MTVAL   : 0x4200a304  
+MHARTID : 0x3fc87408  
+[0;31mE (109278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (109278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (109278) task_wdt: Tasks currently running:[0m
+[0;31mE (109278) task_wdt: CPU 0: main[0m
+[0;31mE (109278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4200e8f2  RA      : 0x4200e9f6  SP      : 0x3fc8f520  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8cf78  S1      : 0x3fc8f668  A0      : 0x3fc8f668  A1      : 0x3fc8cf78  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x000008c5  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x3fc8f668  MCAUSE  : 0x3fc8cf78  MTVAL   : 0x4200e9f6  
+MHARTID : 0x00000000  
+[0;31mE (114278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (114278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (114278) task_wdt: Tasks currently running:[0m
+[0;31mE (114278) task_wdt: CPU 0: main[0m
+[0;31mE (114278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x40383a86  RA      : 0x40383c44  SP      : 0x3fc8f430  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d1cc  S1      : 0x00000000  A0      : 0x00000001  A1      : 0x00000000  
+A2      : 0x00000000  A3      : 0x00000001  A4      : 0x00000000  A5      : 0x600c2000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x4200e8a4  S5      : 0x00000001  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc90038  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+[0;31mE (119278) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (119278) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (119278) task_wdt: Tasks currently running:[0m
+[0;31mE (119278) task_wdt: CPU 0: main[0m
+[0;31mE (119278) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4200937e  RA      : 0x42009b8a  SP      : 0x3fc8f4d0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8cfe0  S1      : 0x3fc8f668  A0      : 0x3fc8f668  A1      : 0x3fc8cfe0  
+A2      : 0x3fc8a9f0  A3      : 0x00000004  A4      : 0x00000009  A5      : 0x4200473a  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x3fc8a9fc  
+S4      : 0x4200e8a4  S5      : 0x00000002  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000004  MTVEC   : 0x3fc8d11c  MCAUSE  : 0x3fc8f52c  MTVAL   : 0x3fc8cfe0  
+MHARTID : 0x3fc87408  
+[0;31mE (5162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (5162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (5162) task_wdt: Tasks currently running:[0m
+[0;31mE (5162) task_wdt: CPU 0: main[0m
+[0;31mE (5162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038557c  RA      : 0x40383bfc  SP      : 0x3fc8f470  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d174  S1      : 0x3fc8f610  A0      : 0x3fc8d174  A1      : 0x00000004  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000001  A5      : 0x00000004  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x3fc8a9fc  
+S4      : 0x4200e8a4  S5      : 0x00000002  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000004  MCAUSE  : 0x3fc8f4bc  MTVAL   : 0x40381350  
+MHARTID : 0x3fc8ffb4  
+[0;31mE (10162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (10162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (10162) task_wdt: Tasks currently running:[0m
+[0;31mE (10162) task_wdt: CPU 0: main[0m
+[0;31mE (10162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x40383c2c  RA      : 0x40383bfc  SP      : 0x3fc8f4e0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d11c  S1      : 0x3fc8f610  A0      : 0x3fc8f610  A1      : 0x00000004  
+A2      : 0x00000000  A3      : 0x00000001  A4      : 0x00000001  A5      : 0x3fc8c000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x42006276  MTVEC   : 0x00000004  MCAUSE  : 0x3fc8f52c  MTVAL   : 0x40381350  
+MHARTID : 0x3fc87408  
+[0;31mE (15162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (15162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (15162) task_wdt: Tasks currently running:[0m
+[0;31mE (15162) task_wdt: CPU 0: main[0m
+[0;31mE (15162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x40383d96  RA      : 0x40383f30  SP      : 0x3fc8f440  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc90038  S1      : 0xffffffff  A0      : 0x3fc90038  A1      : 0xffffffff  
+A2      : 0x00000004  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x3fc8c000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0xffffffff  
+S4      : 0x3fc8ffb4  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x4200e8a4  MTVEC   : 0x00000002  MCAUSE  : 0x00000001  MTVAL   : 0xffffffff  
+MHARTID : 0x00000000  
+[0;31mE (20162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (20162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (20162) task_wdt: Tasks currently running:[0m
+[0;31mE (20162) task_wdt: CPU 0: main[0m
+[0;31mE (20162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038429e  RA      : 0x40384304  SP      : 0x3fc8f490  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d11c  S1      : 0x00000000  A0      : 0x00000001  A1      : 0xffffffff  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x600c2000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0xffffffff  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc8d11c  MTVAL   : 0x40383e22  
+MHARTID : 0x00000000  
+[0;31mE (25162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (25162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (25162) task_wdt: Tasks currently running:[0m
+[0;31mE (25162) task_wdt: CPU 0: main[0m
+[0;31mE (25162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x42009b58  RA      : 0x42009b8a  SP      : 0x3fc8f4f0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8cf6c  S1      : 0x3fc8d118  A0      : 0x00000000  A1      : 0x3fc8f4dc  
+A2      : 0x00000000  A3      : 0x00000001  A4      : 0x00000000  A5      : 0x00000000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x3fc8a9fc  
+S4      : 0x4200e8a4  S5      : 0xffffffff  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000001  MCAUSE  : 0x00000000  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+[0;31mE (30162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (30162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (30162) task_wdt: Tasks currently running:[0m
+[0;31mE (30162) task_wdt: CPU 0: main[0m
+[0;31mE (30162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x40383f36  RA      : 0x40383f30  SP      : 0x3fc8f460  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d1cc  S1      : 0xffffffff  A0      : 0x00000001  A1      : 0xffffffff  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x00000001  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0xffffffff  
+S4      : 0x4200e8a4  S5      : 0x00000001  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000004  MTVEC   : 0x3fc8d1cc  MCAUSE  : 0x3fc8f4bc  MTVAL   : 0x403812bc  
+MHARTID : 0x00000000  
+[0;31mE (35162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (35162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (35162) task_wdt: Tasks currently running:[0m
+[0;31mE (35162) task_wdt: CPU 0: main[0m
+[0;31mE (35162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038429e  RA      : 0x40384304  SP      : 0x3fc8f490  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d11c  S1      : 0x00000000  A0      : 0x00000001  A1      : 0xffffffff  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x600c2000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0xffffffff  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc8d11c  MTVAL   : 0x40383e22  
+MHARTID : 0x00000000  
+[0;31mE (40162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (40162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (40162) task_wdt: Tasks currently running:[0m
+[0;31mE (40162) task_wdt: CPU 0: main[0m
+[0;31mE (40162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038124a  RA      : 0x403812bc  SP      : 0x3fc8f480  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x00000001  S1      : 0x3fc90038  A0      : 0x00000001  A1      : 0xffffffff  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x00000001  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000004  S3      : 0xffffffff  
+S4      : 0x3fc8ffb4  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x3fc8f52c  MTVEC   : 0x00000000  MCAUSE  : 0x3fc8d11c  MTVAL   : 0x3fc8a9fc  
+MHARTID : 0x00000000  
+[0;31mE (45162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (45162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (45162) task_wdt: Tasks currently running:[0m
+[0;31mE (45162) task_wdt: CPU 0: main[0m
+[0;31mE (45162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038429e  RA      : 0x40384304  SP      : 0x3fc8f420  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d174  S1      : 0x00000000  A0      : 0x00000001  A1      : 0x00000000  
+A2      : 0x00000000  A3      : 0x00000001  A4      : 0x00000000  A5      : 0x600c2000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x4200e8a4  S5      : 0x00000002  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc8d174  MTVAL   : 0x40383a82  
+MHARTID : 0x00000000  
+[0;31mE (50162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (50162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (50162) task_wdt: Tasks currently running:[0m
+[0;31mE (50162) task_wdt: CPU 0: main[0m
+[0;31mE (50162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x42009b54  RA      : 0x4200e974  SP      : 0x3fc8f4f0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8a9f0  S1      : 0x00000000  A0      : 0x3fc8a9fc  A1      : 0x4200e8a4  
+A2      : 0x3fc8a9f0  A3      : 0x00000004  A4      : 0x00000004  A5      : 0x00000001  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x3fc8a9fc  
+S4      : 0x4200e8a4  S5      : 0xffffffff  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x3fc87408  MTVEC   : 0x42005f82  MCAUSE  : 0x0000000f  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  
+[0;31mE (55162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (55162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (55162) task_wdt: Tasks currently running:[0m
+[0;31mE (55162) task_wdt: CPU 0: main[0m
+[0;31mE (55162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038558e  RA      : 0x40381218  SP      : 0x3fc8f480  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8a9ac  S1      : 0x3fc90038  A0      : 0x3fc8a9ac  A1      : 0xffffffff  
+A2      : 0x00000004  A3      : 0x00000000  A4      : 0x3fc8c000  A5      : 0x00000001  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000004  S3      : 0xffffffff  
+S4      : 0x3fc8ffb4  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc8d11c  MTVAL   : 0x3fc8a9fc  
+MHARTID : 0x00000000  
+[0;31mE (60162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (60162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (60162) task_wdt: Tasks currently running:[0m
+[0;31mE (60162) task_wdt: CPU 0: main[0m
+[0;31mE (60162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x4038429e  RA      : 0x40384304  SP      : 0x3fc8f420  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d174  S1      : 0x00000000  A0      : 0x00000001  A1      : 0xffffffff  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x600c2000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0xffffffff  
+S4      : 0x4200e8a4  S5      : 0x00000002  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0x3fc90038  MTVAL   : 0x40383e22  
+MHARTID : 0x00000000  
+[0;31mE (65162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (65162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (65162) task_wdt: Tasks currently running:[0m
+[0;31mE (65162) task_wdt: CPU 0: main[0m
+[0;31mE (65162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x42009348  RA      : 0x420093ac  SP      : 0x3fc8f4b0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d048  S1      : 0x3fc8f668  A0      : 0x00000000  A1      : 0x3fc8d048  
+A2      : 0x00000004  A3      : 0x00000004  A4      : 0x00000000  A5      : 0x00000001  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x3fc8d2a8  
+S4      : 0x4200e8a4  S5      : 0x00000001  S6      : 0x00000001  S7      : 0xffffffff  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x3fc87408  MTVEC   : 0x42005f82  MCAUSE  : 0x0000000f  MTVAL   : 0x3fc8a9fc  
+MHARTID : 0x00000000  
+[0;31mE (70162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (70162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (70162) task_wdt: Tasks currently running:[0m
+[0;31mE (70162) task_wdt: CPU 0: main[0m
+[0;31mE (70162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x403813b4  RA      : 0x4200619c  SP      : 0x3fc8f4c0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8ffb4  S1      : 0x00000080  A0      : 0x3fc8a9ac  A1      : 0x3fc8ffb4  
+A2      : 0x00000080  A3      : 0x00000000  A4      : 0x3fc8c000  A5      : 0x4200617c  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x00000080  
+S4      : 0x3fc8ffb4  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x3fc8f668  MCAUSE  : 0x00000000  MTVAL   : 0x3fc8f668  
+MHARTID : 0x00000080  
+[0;31mE (75162) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[0;31mE (75162) task_wdt:  - IDLE (CPU 0)[0m
+[0;31mE (75162) task_wdt: Tasks currently running:[0m
+[0;31mE (75162) task_wdt: CPU 0: main[0m
+[0;31mE (75162) task_wdt: Print CPU 0 (current core) backtrace[0m
+Print CPU 0 (current core) registers
+Core  0 register dump:
+MEPC    : 0x40383adc  RA      : 0x403839c2  SP      : 0x3fc8f4a0  GP      : 0x3fc8b000  
+TP      : 0x3fc87408  T0      : 0x42005f82  T1      : 0x0000000f  T2      : 0x00000000  
+S0/FP   : 0x3fc8d11c  S1      : 0x00000000  A0      : 0x00000002  A1      : 0x00000000  
+A2      : 0x00000000  A3      : 0x00000000  A4      : 0x00000001  A5      : 0x00000000  
+A6      : 0x42005b78  A7      : 0x0000000a  S2      : 0x00000000  S3      : 0x00000000  
+S4      : 0x00000000  S5      : 0x00000000  S6      : 0x00000000  S7      : 0x00000000  
+S8      : 0x00000000  S9      : 0x00000000  S10     : 0x00000000  S11     : 0x00000000  
+T3      : 0x00000000  T4      : 0x00000000  T5      : 0x00000000  T6      : 0x00000000  
+MSTATUS : 0x00000000  MTVEC   : 0x00000000  MCAUSE  : 0xffffffff  MTVAL   : 0x00000000  
+MHARTID : 0x00000000  

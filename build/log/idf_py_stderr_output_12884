@@ -1,0 +1,363 @@
+[0;33m--- WARNING: GDB cannot open serial ports accessed as COMx[0m
+[0;33m--- Using \\.\COM3 instead...[0m
+[0;33m--- esp-idf-monitor 1.4.0 on \\.\COM3 115200 ---[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H ---[0m
+[0;33m0x4038428e: xPortSetInterruptMaskFromISR at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:493
+[0m
+[0;33mStack dump detected[0m
+[0;33m0x42009376: _fflush_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/fflush.c:272
+0x42009b8a: _fwalk_sglue at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/fwalk.c:47 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[0;33m0x4038429e: vPortClearInterruptMaskFromISR at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:520
+0x40384304: vPortExitCritical at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:623
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[0;33m0x40383e22: xQueueSemaphoreTake at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/queue.c:1778
+[0m
+[0;33m0x4038558e: xTaskGetSchedulerState at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/tasks.c:4966
+0x403812dc: lock_release_generic at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/locks.c:173 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[0;33m0x4200937e: _fflush_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/fflush.c:274
+0x42009b8a: _fwalk_sglue at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/fwalk.c:47 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x4200473a: esp_cleanup_r at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/newlib_init.c:60
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[0;33m0x4038429e: vPortClearInterruptMaskFromISR at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:520
+0x40384304: vPortExitCritical at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:623
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[0;33m0x40383a82: xQueueGenericSend at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/queue.c:1057
+[0m
+[0;33m0x4200937e: _fflush_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/fflush.c:274
+0x42009b8a: _fwalk_sglue at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/fwalk.c:47 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x4200473a: esp_cleanup_r at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/newlib_init.c:60
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[0;33m0x403842a0: vPortEnterCritical at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:598
+0x40383e90: xQueueSemaphoreTake at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/queue.c:1731
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[0;33m0x4200e8f2: __srefill_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:55
+0x4200e9f6: __srget_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/rget.c:47
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e9f6: __srget_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/rget.c:47
+[0m
+[0;33m0x4038429e: vPortClearInterruptMaskFromISR at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:520
+0x40384304: vPortExitCritical at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:623
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x40383a82: xQueueGenericSend at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/queue.c:1057
+[0m
+[0;33m0x4038558e: xTaskGetSchedulerState at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/tasks.c:4966
+0x40381218: lock_acquire_generic at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/locks.c:123 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x40381350: lock_release_generic at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/locks.c:190
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4038429e: vPortClearInterruptMaskFromISR at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:520
+0x40384304: vPortExitCritical at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:623
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x40383e22: xQueueSemaphoreTake at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/queue.c:1778
+[0m
+[0;33m0x403813f2: _lock_release_recursive at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/locks.c:201
+[0m
+[0;33m0x42009376: _fflush_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/fflush.c:272
+0x42009b8a: _fwalk_sglue at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/fwalk.c:47 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[0;33m0x4038429e: vPortClearInterruptMaskFromISR at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:520
+0x40384304: vPortExitCritical at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:623
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[0;33m0x40383a82: xQueueGenericSend at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/queue.c:1057
+[0m
+[0;33m0x403839aa: xQueueGenericSend at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/queue.c:931
+0x40383c44: xQueueGiveMutexRecursive at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/queue.c:796
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200a304: __errno at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/errno/errno.c:18
+[0m
+[0;33m0x4038558e: xTaskGetSchedulerState at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/tasks.c:4966
+0x403812dc: lock_release_generic at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/locks.c:173 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[0;33m0x4038558e: xTaskGetSchedulerState at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/tasks.c:4966
+0x403812dc: lock_release_generic at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/locks.c:173 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[0;33m0x4038429e: vPortClearInterruptMaskFromISR at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:520
+0x40384304: vPortExitCritical at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:623
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[0;33m0x40383e22: xQueueSemaphoreTake at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/queue.c:1778
+[0m
+[0;33m0x403839aa: xQueueGenericSend at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/queue.c:931
+0x40383c44: xQueueGiveMutexRecursive at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/queue.c:796
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200a304: __errno at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/errno/errno.c:18
+[0m
+[0;33m0x4200e8f2: __srefill_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:55
+0x4200e9f6: __srget_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/rget.c:47
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e9f6: __srget_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/rget.c:47
+[0m
+[0;33m0x40383a86: xQueueGenericSend at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/queue.c:1168
+0x40383c44: xQueueGiveMutexRecursive at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/queue.c:796
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[0;33m0x4200937e: _fflush_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/fflush.c:274
+0x42009b8a: _fwalk_sglue at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/fwalk.c:47 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_fstat at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:237
+[0m
+[0;33m0x4200473a: esp_cleanup_r at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/newlib_init.c:60
+[0m
+[0;33m0x42005b78: console_read at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_console.c:96
+[0m
+[0;33m0x4200e8a4: lflush at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/refill.c:28
+[0m
+[1;31mNone[0m
+[0;33mWaiting for the device to reconnect[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m[0m
+[0;33m0x4038557c: pxPortInitialiseStack at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:411
+0x40383bfc: prvSendItemDoneNoSplit at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:398 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x4200e8a4: _vfiprintf_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/vfiprintf.c:1528 (discriminator 80)
+[0m
+[0;33m0x40381350: lock_release_generic at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/locks.c:190
+[0m
+[0;33m0x40383c2c: prvSendItemDoneNoSplit at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:402
+0x40383bfc: prvSendItemDoneNoSplit at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:398 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x42006276: usb_serial_jtag_return_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:185 (discriminator 1)
+0x40381350: lock_release_generic at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/locks.c:190
+[0m
+[0;33m0x40383d96: prvInitializeNewRingbuffer at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:248
+0x40383f30: prvCopyItemAllowSplit at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:452
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x4200e8a4: _vfiprintf_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/vfiprintf.c:1528 (discriminator 80)
+[0m
+[0;33m0x4038429e: xRingbufferCreate at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:944
+0x40384304: xRingbufferSendFromISR at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:1055
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x40383e22: prvCopyItemByteBuf at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:473 (discriminator 1)
+[0m
+[0;33m0x42009b58: std at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/findfp.c:70
+0x42009b8a: std at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/findfp.c:85
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x4200e8a4: _vfiprintf_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/vfiprintf.c:1528 (discriminator 80)
+[0m
+[0;33m0x40383f36: prvCopyItemAllowSplit at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:452
+0x40383f30: prvCopyItemAllowSplit at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:452
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x4200e8a4: _vfiprintf_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/vfiprintf.c:1528 (discriminator 80)
+[0m
+[0;33m0x403812bc: lock_acquire_generic at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/locks.c:144
+[0m
+[0;33m0x4038429e: xRingbufferCreate at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:944
+0x40384304: xRingbufferSendFromISR at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:1055
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x40383e22: prvCopyItemByteBuf at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:473 (discriminator 1)
+[0m
+[0;33m0x4038124a: lock_acquire_generic at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/locks.c:150
+0x403812bc: lock_acquire_generic at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/locks.c:144
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x4038429e: xRingbufferCreate at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:944
+0x40384304: xRingbufferSendFromISR at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:1055
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x4200e8a4: _vfiprintf_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/vfiprintf.c:1528 (discriminator 80)
+[0m
+[0;33m0x40383a82: prvAcquireItemNoSplit at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:330 (discriminator 3)
+[0m
+[0;33m0x42009b54: std at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/findfp.c:68
+0x4200e974: _vfiprintf_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/vfiprintf.c:1536 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x4200e8a4: _vfiprintf_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/vfiprintf.c:1528 (discriminator 80)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x4200e8a4: _vfiprintf_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/vfiprintf.c:1528 (discriminator 80)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x4038558e: uxInitialiseStackTLS at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:217
+ (inlined by) pxPortInitialiseStack at C:/Espressif/frameworks/esp-idf-v5.2.2/components/freertos/FreeRTOS-Kernel/portable/riscv/port.c:421
+0x40381218: lock_acquire_generic at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/locks.c:123 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x4038429e: xRingbufferCreate at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:944
+0x40384304: xRingbufferSendFromISR at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:1055
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x4200e8a4: _vfiprintf_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/vfiprintf.c:1528 (discriminator 80)
+[0m
+[0;33m0x40383e22: prvCopyItemByteBuf at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:473 (discriminator 1)
+[0m
+[0;33m0x42009348: load_partitions at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_partition/partition.c:148
+0x420093ac: load_partitions at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_partition/partition.c:217
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x4200e8a4: _vfiprintf_r at /builds/idf/crosstool-NG/.build/HOST-x86_64-w64-mingw32/riscv32-esp-elf/src/newlib/newlib/libc/stdio/vfiprintf.c:1528 (discriminator 80)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x403813b4: _lock_acquire_recursive at C:/Espressif/frameworks/esp-idf-v5.2.2/components/newlib/locks.c:157
+0x4200619c: usb_serial_jtag_tcsetattr at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:310
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x4200617c: usb_serial_jtag_tcsetattr at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:290
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[0;33m0x40383adc: prvSendItemDoneNoSplit at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:372 (discriminator 1)
+0x403839c2: prvGetItemDefault at C:/Espressif/frameworks/esp-idf-v5.2.2/components/esp_ringbuf/ringbuf.c:542 (discriminator 1)
+[0m
+[0;33m0x42005f82: usb_serial_jtag_tx_char at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs_usb_serial_jtag.c:126 (discriminator 1)
+[0m
+[0;33m0x42005b78: esp_vfs_rename at C:/Espressif/frameworks/esp-idf-v5.2.2/components/vfs/vfs.c:708 (discriminator 2)
+[0m
+[1;31mNone[0m
+[0;33mWaiting for the device to reconnect[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m[0;33m.[0m

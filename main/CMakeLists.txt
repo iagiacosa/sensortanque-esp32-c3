@@ -4,6 +4,7 @@ idf_component_register(
         "modulos/tanque_config.c"
         "modulos/sensor_gpio.c"
         "modulos/medir_pulso.S"
+        "modulos/calculo_nivel.c"
     INCLUDE_DIRS
         "."
         "modulos"

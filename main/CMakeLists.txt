@@ -2,6 +2,8 @@ idf_component_register(
     SRCS
         "main.c"
         "modulos/tanque_config.c"
+        "modulos/sensor_gpio.c"
+        "modulos/medir_pulso.S"
     INCLUDE_DIRS
         "."
         "modulos"

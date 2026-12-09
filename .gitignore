@@ -1,0 +1,11 @@
+# Archivos generados al compilar con ESP-IDF
+build/
+sdkconfig.old
+
+# Archivos temporales y de editor
+.vscode/
+.cache/
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db

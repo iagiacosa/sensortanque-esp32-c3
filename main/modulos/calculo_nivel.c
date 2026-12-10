@@ -1,15 +1,5 @@
 #include "calculo_nivel.h"
 
-//definimos por si no fueron definidas antes en otro archivo o en el compilador
-
-#ifndef FREC_CPU_MHZ
-#define FREC_CPU_MHZ 160.0f
-#endif
-
-#ifndef VEL_SONIDO_CM_POR_US
-#define VEL_SONIDO_CM_POR_US 0.0343f
-#endif
-
 resultado_nivel_t calcular_estado_liquido(
     uint32_t ciclos_echo,
     int altura_tanque_cm,

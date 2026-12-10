@@ -1,5 +1,4 @@
 #include "medir_pulso.h"
-#include "driver/gpio.h"
 
 void sensor_gpio_init(void) {
     //dejamos al GPIO4 (trig) como salida en 0

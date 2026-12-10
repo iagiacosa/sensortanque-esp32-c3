@@ -1,6 +1,14 @@
 #ifndef CALCULO_NIVEL_H
 #define CALCULO_NIVEL_H
 
+#ifndef FREC_CPU_MHZ
+#define FREC_CPU_MHZ 160.0f
+#endif
+
+#ifndef VEL_SONIDO_CM_POR_US
+#define VEL_SONIDO_CM_POR_US 0.0343f
+#endif
+
 #include <stdbool.h>
 #include <stdint.h>
 

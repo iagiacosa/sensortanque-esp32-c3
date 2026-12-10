@@ -4,6 +4,7 @@
 #define MEDIR_PULSO_H
 
 #include <stdint.h>
+#include "driver/gpio.h"
 
 //configura GPIO4 (Trig) como salida en 0 y GPIO3 (ECHO) como entrada
 void sensor_gpio_init(void);

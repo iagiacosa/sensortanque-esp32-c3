@@ -1,4 +1,4 @@
-#ifndef REPORTE_UAR_H
+#ifndef REPORTE_UART_H
 #define REPORTE_UART_H
 
 #include "calculo_nivel.h"

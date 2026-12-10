@@ -4,8 +4,9 @@
 #include "freertos/task.h"
 #include "tanque_config.h"  //traemos la declaracion de ingresar_altura_tanque_cm()
 #include "medir_pulso.h"  //traemos al declaracion de medir_pulso_ciclos()
-#include "calculo_nivel.h" 
-#include "reporte_uart.h"
+#include "calculo_nivel.h" //
+#include "reporte_uart.h" //traemos la declaracion de reportar_estado_uart()
+#include "estado_critico.h" //traemos la declaracion de evaluar_estado_critico()
 
 #define UMBRAL_TENDENCIA_PCT 2.0f
 
@@ -32,7 +33,7 @@ void app_main(void){
         if (ciclos == 0) {
             printf("Sin eco / timeout en la medicion\n");
         } else {
-            resultado_nivel_t estado= calcular_estado_liquido(
+            resultado_nivel_t estado=calcular_estado_liquido(
                 ciclos,
                 altura_total_cm,
                 porcentaje_anterior,
@@ -42,16 +43,17 @@ void app_main(void){
 
             reportar_estado_uart(estado.porcentaje_llenado,estado.tendencia);
 
+            int modo_estado=evaluar_estado_critico(estado.porcentaje_llenado);
+            printf("Modo Estado: %d (%s)\n", modo_estado,modo_a_texto(modo_estado));
             porcentaje_anterior=estado.porcentaje_llenado;
             tiene_lectura_previa=true;
         }
-        
+
         vTaskDelay(pdMS_TO_TICKS(1000));
     }
 }
 
     // Próximos pasos del flujo (los iremos agregando uno por uno):
-    // 3.2.5 Evaluar estado crítico (C)
     // 3.2.6 Configurar buzzer (Assembler)
     // 3.2.7 Gestionar demoras (C)
 

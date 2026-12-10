@@ -6,6 +6,7 @@ idf_component_register(
         "modulos/medir_pulso.S"
         "modulos/calculo_nivel.c"
         "modulos/reporte_uart.c"
+        "modulos/estado_critico.c"
     INCLUDE_DIRS
         "."
         "modulos"

@@ -1,5 +1,3 @@
-#define NIVEL_BAJO 15
-#define NIVEL_LLENO 95
 #include "evaluar_estado.h"
 
 #define NIVEL_BAJO 15
@@ -22,3 +20,11 @@ estado_critico_t evaluar_estado(float porcentaje){
     }
 }
 
+const char *modo_a_texto(estado_critico_t modo) {
+    switch (modo) {
+        case MODO_NORMAL:       return "NORMAL";
+        case MODO_NIVEL_BAJO:  return "NIVEL BAJO";
+        case MODO_TANQUE_LLENO: return "TANQUE LLENO";
+        default:                return "DESCONOCIDO";
+    }
+}

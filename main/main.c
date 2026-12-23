@@ -6,6 +6,9 @@
 #include "medir_pulso.h"  //traemos al declaracion de medir_pulso_ciclos()
 #include "calculo_nivel.h" 
 #include "reporte_uart.h"
+#include "configurar_buzzer.h"
+#include "evaluar_estado.h"
+
 
 #define UMBRAL_TENDENCIA_PCT 2.0f
 
@@ -19,6 +22,7 @@ void app_main(void){
 
     //configuramos el GPIO4 y el GPIO3 antes de llamar al Assembler
     sensor_gpio_init();
+    buzzer_gpio_init();
 
     //estado hisotrico para calcular la tendencia
     float porcentaje_anterior=0.0f;
@@ -28,9 +32,14 @@ void app_main(void){
     while(1){
         //medimos el pulso echo en ciclos de CPU
         uint32_t ciclos=medir_pulso_ciclos();
-        
-        if (ciclos == 0) {
-            printf("Sin eco / timeout en la medicion\n");
+
+        printf("ciclos crudos = %lu\n", (unsigned long)ciclos);
+
+        // Dentro del while(1), justo despues de uint32_t ciclos = medir_pulso_ciclos();
+        if (ciclos==0) {
+            printf("Lectura invalida/ruido (ciclos=%lu)\n", (unsigned long)ciclos);
+            vTaskDelay(pdMS_TO_TICKS(500));
+            continue;
         } else {
             resultado_nivel_t estado= calcular_estado_liquido(
                 ciclos,
@@ -42,6 +51,10 @@ void app_main(void){
 
             reportar_estado_uart(estado.porcentaje_llenado,estado.tendencia);
 
+            int modo_estado = evaluar_estado(estado.porcentaje_llenado);
+            printf("Modo Estado: %d (%s)\n", modo_estado, modo_a_texto(modo_estado));
+        
+            configurar_buzzer(modo_estado, 1000);
             porcentaje_anterior=estado.porcentaje_llenado;
             tiene_lectura_previa=true;
         }

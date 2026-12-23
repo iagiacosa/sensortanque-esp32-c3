@@ -2,11 +2,17 @@ idf_component_register(
     SRCS
         "main.c"
         "modulos/tanque_config.c"
-        "modulos/sensor_gpio.c"
+        "modulos/medir_pulso.c"
         "modulos/medir_pulso.S"
         "modulos/calculo_nivel.c"
         "modulos/reporte_uart.c"
+        "modulos/configurar_buzzer.S"
+        "modulos/configurar_buzzer.c"
+        "modulos/evaluar_estado.c"
+        "modulos/demoras_temporales.c"
     INCLUDE_DIRS
         "."
         "modulos"
+    PRIV_REQUIRES
+        driver
 )

@@ -7,6 +7,7 @@ typedef enum{
     MODO_TANQUE_LLENO=2
 } estado_critico_t;
 
-estado_critico_t evaluar_estado(int porcentaje);
+estado_critico_t evaluar_estado(float porcentaje);
+const char *modo_a_texto(estado_critico_t modo);
 
 #endif

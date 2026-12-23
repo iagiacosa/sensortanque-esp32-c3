@@ -15,8 +15,8 @@
 .equ CSR_MPCCR, 0x7e2 #Registro de conteo de ciclos
 
 #creamos las mascaras de pines (GPIO4=TRIG y GPIO3=ECHO)
-.equ MASK_TRIG, (1<<4) #0x10->GPIO4 desplaza un 1 cuatro lugares a la izq: apunta al gpio 4
-.equ MASK_ECHO, (1<<3) #0x08->GPIO3 desplaza un 1 tres lugares a la izq: apunta al gpio 3
+.equ MASK_TRIG, (1<<6) #0x10->GPIO4 desplaza un 1 cuatro lugares a la izq: apunta al gpio 4
+.equ MASK_ECHO, (1<<7) #0x08->GPIO3 desplaza un 1 tres lugares a la izq: apunta al gpio 3
 
 #creamos las constantes de tiempo sabiendoq ue 1us=160 ciclos
 .equ CICLOS_10US, 1600 #10us*160ciclos

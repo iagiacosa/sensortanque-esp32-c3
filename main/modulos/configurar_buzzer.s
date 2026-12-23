@@ -17,8 +17,8 @@
 .equ MASK_BUZZER, (1<<5) #0x20 -> GPIO5
 
 # constantes de tiempo sabiendo que 1us=160 ciclos
-.equ CICLOS_250US, 40000 #250*160=40000 ciclos
-.equ CICLOS_1MS, 160000 #1000*160=160000 ciclos
+.equ CICLOS_250US, 40000 #2 50*160=40000 ciclos
+.equ CICLOS_1MS, 160000 # 1000*160=160000 ciclos
 
 configurar_buzzer:
 # guardamos los registros que vamos a utilizar

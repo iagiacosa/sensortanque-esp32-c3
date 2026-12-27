@@ -9,7 +9,6 @@ idf_component_register(
         "modulos/configurar_buzzer.S"
         "modulos/configurar_buzzer.c"
         "modulos/evaluar_estado.c"
-        "modulos/demoras_temporales.c"
     INCLUDE_DIRS
         "."
         "modulos"

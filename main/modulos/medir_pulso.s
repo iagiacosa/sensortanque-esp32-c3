@@ -1,5 +1,4 @@
-# hacemos visible la etiqueta para el enlazador (linker)
-
+#hacemos visible la etiqueta para el enlazador (linker), asi main.c y medir_pulso.h puedan llamarla
 .section .text
 .global medir_pulso_ciclos
 .type medir_pulso_ciclos, @function
@@ -10,13 +9,13 @@
 .equ GPIO_IN_REG, 0x6000403C #registro donde leemos el estado actual de todos los pines de entrada 
 
 #contador de ciclos en esp
-.equ CSR_MPCER, 0x7e0 #Habilitar contador de rendimiento
-.equ CSR_MPCMR, 0x7e1 #Modo del contador (contar ciclos)
-.equ CSR_MPCCR, 0x7e2 #Registro de conteo de ciclos
+.equ CSR_MPCER, 0x7e0 #habilitarmos el contador de rendimiento
+.equ CSR_MPCMR, 0x7e1 #modo del contador (contar ciclos)
+.equ CSR_MPCCR, 0x7e2 #lectura del contador
 
-#creamos las mascaras de pines (GPIO4=TRIG y GPIO3=ECHO)
-.equ MASK_TRIG, (1<<6) #0x10->GPIO4 desplaza un 1 cuatro lugares a la izq: apunta al gpio 4
-.equ MASK_ECHO, (1<<7) #0x08->GPIO3 desplaza un 1 tres lugares a la izq: apunta al gpio 3
+#creamos las mascaras de pines (GPIO6=TRIG y GPIO7=ECHO)
+.equ MASK_TRIG, (1<<6) #0x10->GPIO6 desplaza un 1 seis lugares a la izq: apunta al gpio 6
+.equ MASK_ECHO, (1<<7) #0x08->GPIO7 desplaza un 1 siete lugares a la izq: apunta al gpio 7
 
 #creamos las constantes de tiempo sabiendoq ue 1us=160 ciclos
 .equ CICLOS_10US, 1600 #10us*160ciclos

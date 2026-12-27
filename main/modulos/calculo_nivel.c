@@ -1,15 +1,5 @@
 #include "calculo_nivel.h"
 
-//definimos por si no fueron definidas antes en otro archivo o en el compilador
-
-#ifndef FREC_CPU_MHZ
-#define FREC_CPU_MHZ 160.0f
-#endif
-
-#ifndef VEL_SONIDO_CM_POR_US
-#define VEL_SONIDO_CM_POR_US 0.0343f
-#endif
-
 resultado_nivel_t calcular_estado_liquido(
     uint32_t ciclos_echo,
     int altura_tanque_cm,
@@ -17,7 +7,7 @@ resultado_nivel_t calcular_estado_liquido(
     bool tiene_lectura_previa,
     float umbral_tolerancia_pct
 ){
-    //creamos una estructura resultado_nivel_t con valores seguros por defecto por si hay datos inalidos
+    //creamos una estructura resultado_nivel_t con valores seguros por defecto por si hay datos invalidos
     resultado_nivel_t res={
         .distancia_cm=0.0f,
         .altura_agua_cm=0.0f,
@@ -56,9 +46,15 @@ resultado_nivel_t calcular_estado_liquido(
     res.porcentaje_llenado=porcentaje;
 
     //primero aseguramos que la tolerancia no sea negativa
-    float tolerancia=(umbral_tolerancia_pct>=0.0f)?umbral_tolerancia_pct:0.0f;
+    //la tolerancia es el limite minimo de cambio que exigimos para decir que el nivel realmente cambio
+    float tolerancia=umbral_tolerancia_pct;
+    if (tolerancia<0.0f){
+        tolerancia=0.0f;
+    }
+    
     //si tiene lectura previa calcula la diferencioa 
     if (tiene_lectura_previa){
+        //diferencia=porcentaje_actual-porcentaje_anterior
         float diferencia= res.porcentaje_llenado-porcentaje_anterior;
         if (diferencia>tolerancia){
             res.tendencia=TENDENCIA_SUBIENDO;
